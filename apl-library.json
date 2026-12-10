@@ -3,7 +3,7 @@
  "package": "jc",
  "version": "1.0.0",
  "title": "مكتبة jc للغة APL",
- "description": "مكتبة jc للغة APL. كلمات عربية للغة APL تلف حزمة jc.",
+ "description": "تحويل مخرجات أدوات سطر الأوامر إلى JSON بأسماء عربية: مجلدات الإعدادات والبيانات.",
  "entry": "jc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
